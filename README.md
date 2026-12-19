@@ -4,4 +4,4 @@
 
 - Starting with E-Cube Kit.
 
-- A Simple Demo shows the sensors reading are working. ![](docs/demo.mp4)
+- A Simple Demo shows the sensors reading are working ![Demo](docs/demo.gif).
